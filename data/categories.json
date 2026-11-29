@@ -12,12 +12,12 @@
   {
     "id": "AI_TOOLS",
     "name": "AI 工具 / 大模型",
-    "count": 150
+    "count": 151
   },
   {
     "id": "DEV_TOOLS",
     "name": "开发工具",
-    "count": 102
+    "count": 103
   },
   {
     "id": "DIGITAL_MEMBERSHIP",
@@ -27,7 +27,7 @@
   {
     "id": "HARDWARE",
     "name": "硬件设备",
-    "count": 58
+    "count": 60
   },
   {
     "id": "GAMES",
@@ -37,12 +37,12 @@
   {
     "id": "STORAGE",
     "name": "存储 / 网盘",
-    "count": 35
+    "count": 34
   },
   {
     "id": "NETWORK",
     "name": "网络 / 流量 / 代理",
-    "count": 64
+    "count": 65
   },
   {
     "id": "SHOPPING",
@@ -52,7 +52,7 @@
   {
     "id": "EDUCATION",
     "name": "教育 / 课程",
-    "count": 15
+    "count": 16
   },
   {
     "id": "OTHERS",

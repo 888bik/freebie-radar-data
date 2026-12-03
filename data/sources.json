@@ -3,7 +3,7 @@
     "source_id": "nodeseek",
     "name": "NodeSeek",
     "status": "OK",
-    "last_success_at": "2026-12-03T12:17:12Z",
+    "last_success_at": "2026-12-03T14:17:16Z",
     "last_error_at": "2026-12-02T22:17:21Z",
     "last_error": "fetch failed after 3 attempts: https://rss.nodeseek.com/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011))",
     "consecutive_failures": 0,
@@ -14,19 +14,19 @@
     "name": "Linux.do",
     "status": "BLOCKED",
     "last_success_at": null,
-    "last_error_at": "2026-12-03T12:17:19Z",
-    "last_error": "Linux.do BLOCKED: Direct fetch returns Cloudflare 403 'Just a moment...' challenge page (verified by direct curl 2026-11-07); this run's proxied fetch failed with: HTTP 403 Cloudflare challenge page: https://linux.do/latest.rss. No bypass attempted.",
-    "consecutive_failures": 315,
+    "last_error_at": "2026-12-03T14:17:47Z",
+    "last_error": "Linux.do BLOCKED: Direct fetch returns Cloudflare 403 'Just a moment...' challenge page (verified by direct curl 2026-11-07); this run's proxied fetch failed with: fetch failed after 3 attempts: https://linux.do/latest.rss ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)). No bypass attempted.",
+    "consecutive_failures": 316,
     "last_new_count": 0
   },
   {
     "source_id": "v2ex",
     "name": "V2EX",
     "status": "OK",
-    "last_success_at": "2026-12-03T12:17:21Z",
+    "last_success_at": "2026-12-03T14:17:51Z",
     "last_error_at": "2026-12-03T08:17:28Z",
     "last_error": "fetch failed after 3 attempts: https://www.v2ex.com/api/topics/latest.json ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011))",
     "consecutive_failures": 0,
-    "last_new_count": 1
+    "last_new_count": 0
   }
 ]

@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-07T08:17:20Z",
-  "total": 370,
+  "generated_at": "2026-12-07T10:17:06Z",
+  "total": 366,
   "by_deal_type": {
-    "LIMITED_FREE": 281,
+    "LIMITED_FREE": 277,
     "DISCOUNT": 78,
     "FREE": 11
   },
   "by_category": {
-    "AI_TOOLS": 159,
-    "OTHERS": 96,
-    "DOMAIN_NETWORK": 39,
-    "DEV_TOOLS": 136,
-    "HARDWARE": 74,
-    "VPS_CLOUD": 72,
-    "STORAGE": 45,
     "NETWORK": 70,
-    "DIGITAL_MEMBERSHIP": 52,
+    "OTHERS": 93,
+    "VPS_CLOUD": 72,
+    "DOMAIN_NETWORK": 39,
+    "AI_TOOLS": 159,
+    "DEV_TOOLS": 136,
+    "STORAGE": 46,
+    "HARDWARE": 73,
+    "DIGITAL_MEMBERSHIP": 51,
     "EDUCATION": 22,
     "GAMES": 26,
     "SHOPPING": 18

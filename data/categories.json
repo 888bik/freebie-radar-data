@@ -2,37 +2,37 @@
   {
     "id": "VPS_CLOUD",
     "name": "VPS / 云服务器 / 云服务",
-    "count": 75
+    "count": 77
   },
   {
     "id": "DOMAIN_NETWORK",
     "name": "域名 / DNS / SSL / CDN",
-    "count": 41
+    "count": 42
   },
   {
     "id": "AI_TOOLS",
     "name": "AI 工具 / 大模型",
-    "count": 160
+    "count": 162
   },
   {
     "id": "DEV_TOOLS",
     "name": "开发工具",
-    "count": 137
+    "count": 142
   },
   {
     "id": "DIGITAL_MEMBERSHIP",
     "name": "数字会员 / 流媒体订阅",
-    "count": 52
+    "count": 53
   },
   {
     "id": "HARDWARE",
     "name": "硬件设备",
-    "count": 72
+    "count": 74
   },
   {
     "id": "GAMES",
     "name": "游戏",
-    "count": 26
+    "count": 27
   },
   {
     "id": "STORAGE",
@@ -42,7 +42,7 @@
   {
     "id": "NETWORK",
     "name": "网络 / 流量 / 代理",
-    "count": 73
+    "count": 74
   },
   {
     "id": "SHOPPING",

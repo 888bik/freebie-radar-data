@@ -1,5 +1,217 @@
 [
   {
+    "id": 1528,
+    "title": "FreeDns平台免费永久域名 （可挂cf",
+    "summary": "https://freedns.my/zh 可以升级永久不需要续期在兑换中心填兑换码： PERM-4037-EE44永久升级券3STAR-7EED-002FSTAR20STAR-77F3-C6BESTAR*3（STAR可兑换永久升级券）可托管cf域名pvf.cc，kz.ci，xyz.ci兑换码有实效且每个用户只能用",
+    "description": "https://freedns.my/zh 可以升级永久不需要续期在兑换中心填兑换码： PERM-4037-EE44永久升级券3STAR-7EED-002FSTAR20STAR-77F3-C6BESTAR*3（STAR可兑换永久升级券）可托管cf域名pvf.cc，kz.ci，xyz.ci兑换码有实效且每个用户只能用",
+    "deal_type": "LIMITED_FREE",
+    "resource_categories": [
+      "DOMAIN_NETWORK",
+      "STORAGE"
+    ],
+    "source_name": "NodeSeek",
+    "source_url": "https://www.nodeseek.com/post-1116154-1",
+    "related_source_urls": [
+      "https://freedns.my/zh"
+    ],
+    "author": "muyouna",
+    "published_at": "2026-12-08T18:07:31Z",
+    "first_seen_at": "2026-12-08T18:17:04Z",
+    "last_seen_at": "2026-12-08T18:17:04Z",
+    "expires_at": null,
+    "price": null,
+    "original_price": null,
+    "currency": null,
+    "billing_period": null,
+    "renewal_price": null,
+    "benefits": "PERM-4037-EE44",
+    "usage_limits": null,
+    "requirements": null,
+    "region": null,
+    "requires_payment_method": false,
+    "auto_renewal": false,
+    "tags": [
+      "DOMAIN_NETWORK",
+      "STORAGE",
+      "daily"
+    ],
+    "risk_level": "LOW",
+    "confidence_score": 25,
+    "value_score": 70,
+    "risk_score": 10,
+    "verification_status": "NEEDS_REVIEW",
+    "deal_status": "ACTIVE",
+    "fingerprint": "85466b78006e85e960fbafad4985b69375d271f7ec92f55fca10f0190e7e3db6"
+  },
+  {
+    "id": 1529,
+    "title": "付费越狱渠道，包含部分免费越狱",
+    "summary": "tg的https://t.me/+fEol3PFTnCpkMWNl不想付费也可以用免费的越狱，作者老外，未测试",
+    "description": "tg的https://t.me/+fEol3PFTnCpkMWNl不想付费也可以用免费的越狱，作者老外，未测试",
+    "deal_type": "LIMITED_FREE",
+    "resource_categories": [
+      "OTHERS"
+    ],
+    "source_name": "NodeSeek",
+    "source_url": "https://www.nodeseek.com/post-1116151-1",
+    "related_source_urls": [
+      "https://t.me/+fEol3PFTnCpkMWNl不想付费也可以用免费的越狱，作者老外，未测试"
+    ],
+    "author": "达里奥的睾丸",
+    "published_at": "2026-12-08T18:03:33Z",
+    "first_seen_at": "2026-12-08T18:17:04Z",
+    "last_seen_at": "2026-12-08T18:17:04Z",
+    "expires_at": null,
+    "price": null,
+    "original_price": null,
+    "currency": null,
+    "billing_period": null,
+    "renewal_price": null,
+    "benefits": null,
+    "usage_limits": null,
+    "requirements": null,
+    "region": null,
+    "requires_payment_method": false,
+    "auto_renewal": false,
+    "tags": [
+      "OTHERS",
+      "tech"
+    ],
+    "risk_level": "LOW",
+    "confidence_score": 25,
+    "value_score": 70,
+    "risk_score": 10,
+    "verification_status": "NEEDS_REVIEW",
+    "deal_status": "ACTIVE",
+    "fingerprint": "54108ae730b93667454fff801261543fa9f609e232d00302813413834679a8c8"
+  },
+  {
+    "id": 1530,
+    "title": "muse小模型发力了",
+    "summary": "价格对比：MuseEmber1.1定价约$0.07/$0.35每百万token而DeepSeekV4.1Flash官方高峰价是$0.30/$1.20aa排行榜对比：deepseek-32MuseEmber1.1-42",
+    "description": "价格对比：MuseEmber1.1定价约$0.07/$0.35每百万token而DeepSeekV4.1Flash官方高峰价是$0.30/$1.20aa排行榜对比：deepseek-32MuseEmber1.1-42",
+    "deal_type": "DISCOUNT",
+    "resource_categories": [
+      "AI_TOOLS"
+    ],
+    "source_name": "NodeSeek",
+    "source_url": "https://www.nodeseek.com/post-1116142-1",
+    "related_source_urls": [],
+    "author": "Town",
+    "published_at": "2026-12-08T17:51:31Z",
+    "first_seen_at": "2026-12-08T18:17:04Z",
+    "last_seen_at": "2026-12-08T18:17:04Z",
+    "expires_at": null,
+    "price": 0.07,
+    "original_price": null,
+    "currency": "USD",
+    "billing_period": null,
+    "renewal_price": null,
+    "benefits": null,
+    "usage_limits": null,
+    "requirements": null,
+    "region": null,
+    "requires_payment_method": false,
+    "auto_renewal": false,
+    "tags": [
+      "AI_TOOLS",
+      "daily"
+    ],
+    "risk_level": "LOW",
+    "confidence_score": 60,
+    "value_score": 50,
+    "risk_score": 10,
+    "verification_status": "NEEDS_REVIEW",
+    "deal_status": "ACTIVE",
+    "fingerprint": "93519152a8255d24f3da4038410b7dd94335c4441477f5154784422ee07db7a2"
+  },
+  {
+    "id": 1531,
+    "title": "做了一个免费的共享圣诞树：发一个链接，朋友挂饰品、写愿望，圣诞当天才拆开",
+    "summary": "做了一个节日小站 [Hang My Ornament](https://hangmyornament.com/)。\r\n\r\n自己建一棵圣诞树，大约 30 秒，不用注册，也不用邮箱。四种树（Classic Pine、Snowy Fir、Candy Pink、Midnight Gold）和四种树顶（星星、天使、蝴蝶结、雪花），建好会得到一个链接，之后还能换造型，链接不变。\r\n\r\n朋友用手机或电脑浏览器打开链接就能挂饰品，不用下 App，WhatsApp、Instagram 这些内置浏览器也可以。可以玩 20 秒的接饰品小游戏，分数高一点能换到更好看的饰品；也可以跳过，直接选一个普通的。然后点在树枝上，写下自己的名字和一句最多 160 字的愿望。\r\n\r\n愿望会封到 12 月 25 日、树主人当地时间零点再打开。在那之前能看到谁挂了哪个饰品，看不到别人写了什么。一棵树最多 100 个朋友，每人一个饰品。树和饰品会在创建 90 天后自动删掉。全程免费，朋友也不用付费或注册。\r\n\r\n补充一句：愿望是在页面上封着，不是加密。拿到这棵树链接的人，技术上可以从数据接口看到内容，所以适合写节日祝福，不适合写秘密。",
+    "description": "做了一个节日小站 [Hang My Ornament](https://hangmyornament.com/)。\r\n\r\n自己建一棵圣诞树，大约 30 秒，不用注册，也不用邮箱。四种树（Classic Pine、Snowy Fir、Candy Pink、Midnight Gold）和四种树顶（星星、天使、蝴蝶结、雪花），建好会得到一个链接，之后还能换造型，链接不变。\r\n\r\n朋友用手机或电脑浏览器打开链接就能挂饰品，不用下 App，WhatsApp、Instagram 这些内置浏览器也可以。可以玩 20 秒的接饰品小游戏，分数高一点能换到更好看的饰品；也可以跳过，直接选一个普通的。然后点在树枝上，写下自己的名字和一句最多 160 字的愿望。\r\n\r\n愿望会封到 12 月 25 日、树主人当地时间零点再打开。在那之前能看到谁挂了哪个饰品，看不到别人写了什么。一棵树最多 100 个朋友，每人一个饰品。树和饰品会在创建 90 天后自动删掉。全程免费，朋友也不用付费或注册。\r\n\r\n补充一句：愿望是在页面上封着，不是加密。拿到这棵树链接的人，技术上可以从数据接口看到内容，所以适合写节日祝福，不适合写秘密。",
+    "deal_type": "LIMITED_FREE",
+    "resource_categories": [
+      "GAMES"
+    ],
+    "source_name": "V2EX",
+    "source_url": "https://www.v2ex.com/t/1263205",
+    "related_source_urls": [
+      "https://hangmyornament.com/)。"
+    ],
+    "author": "labory20260902",
+    "published_at": "2026-12-08T17:39:07Z",
+    "first_seen_at": "2026-12-08T18:17:05Z",
+    "last_seen_at": "2026-12-08T18:17:05Z",
+    "expires_at": null,
+    "price": null,
+    "original_price": null,
+    "currency": null,
+    "billing_period": null,
+    "renewal_price": null,
+    "benefits": null,
+    "usage_limits": null,
+    "requirements": null,
+    "region": null,
+    "requires_payment_method": false,
+    "auto_renewal": false,
+    "tags": [
+      "GAMES",
+      "create"
+    ],
+    "risk_level": "LOW",
+    "confidence_score": 25,
+    "value_score": 70,
+    "risk_score": 10,
+    "verification_status": "NEEDS_REVIEW",
+    "deal_status": "ACTIVE",
+    "fingerprint": "141f5c2fa3fe35ef44495c40b5c2932c18bc1fc1099188201c4c85de803cb88e"
+  },
+  {
+    "id": 1532,
+    "title": "我做的打字氛围小工具有 100 次下载啦 ～ 做了三款限定皮肤，送给 V 友",
+    "summary": "前阵子我做了个 Mac 打字氛围工具 Happy Typing\r\n\r\n现在下载量超过 100 啦！很开心呀，我马上就做了三款限定皮肤当纪念：\r\n\r\n1. 百封信 - 代表祝福\r\n2. 百盏灯 - 代表追梦\r\n3. 百响铃 - 代表理想\r\n\r\n一次免费领取三款，领完可以一直用。活动到 **12 月 15 日 23:59（北京时间）**。\r\n\r\n电脑端操作：\r\n1. 下载应用：[Happy Typing 官网](https://happytyping.welllived.cn/)\r\n2. 领取皮肤：[打开活动页，领取三款皮肤](https://my.welllived.cn/#/product/happy-typing/bundles) · \r\n\r\n手机操作：\r\n我准备了一个长图物料，里面有二维码\r\n![Happy Typing 百次下载限定，三款皮肤和领取步骤](https://my.welllived.cn/media/happy-typing-100-downloads.png)\r\n\r\n另外，我还准备开发 N 款有意思的 App，尽情期待。感谢大家听我唠叨～☀️",
+    "description": "前阵子我做了个 Mac 打字氛围工具 Happy Typing\r\n\r\n现在下载量超过 100 啦！很开心呀，我马上就做了三款限定皮肤当纪念：\r\n\r\n1. 百封信 - 代表祝福\r\n2. 百盏灯 - 代表追梦\r\n3. 百响铃 - 代表理想\r\n\r\n一次免费领取三款，领完可以一直用。活动到 **12 月 15 日 23:59（北京时间）**。\r\n\r\n电脑端操作：\r\n1. 下载应用：[Happy Typing 官网](https://happytyping.welllived.cn/)\r\n2. 领取皮肤：[打开活动页，领取三款皮肤](https://my.welllived.cn/#/product/happy-typing/bundles) · \r\n\r\n手机操作：\r\n我准备了一个长图物料，里面有二维码\r\n![Happy Typing 百次下载限定，三款皮肤和领取步骤](https://my.welllived.cn/media/happy-typing-100-downloads.png)\r\n\r\n另外，我还准备开发 N 款有意思的 App，尽情期待。感谢大家听我唠叨～☀️",
+    "deal_type": "LIMITED_FREE",
+    "resource_categories": [
+      "OTHERS"
+    ],
+    "source_name": "V2EX",
+    "source_url": "https://www.v2ex.com/t/1263202",
+    "related_source_urls": [
+      "https://happytyping.welllived.cn/)",
+      "https://my.welllived.cn/",
+      "https://my.welllived.cn/media/happy-typing-100-downloads.png)"
+    ],
+    "author": "Chengyunlai",
+    "published_at": "2026-12-08T16:37:11Z",
+    "first_seen_at": "2026-12-08T18:17:05Z",
+    "last_seen_at": "2026-12-08T18:17:05Z",
+    "expires_at": null,
+    "price": null,
+    "original_price": null,
+    "currency": null,
+    "billing_period": null,
+    "renewal_price": null,
+    "benefits": null,
+    "usage_limits": null,
+    "requirements": null,
+    "region": null,
+    "requires_payment_method": false,
+    "auto_renewal": false,
+    "tags": [
+      "OTHERS",
+      "create"
+    ],
+    "risk_level": "LOW",
+    "confidence_score": 45,
+    "value_score": 70,
+    "risk_score": 10,
+    "verification_status": "NEEDS_REVIEW",
+    "deal_status": "ACTIVE",
+    "fingerprint": "68ddcef7cb822d04f952231bd0dcbc92155f0ea167d51439722561a0f0714d59"
+  },
+  {
     "id": 1523,
     "title": "不懂大妈的溢价",
     "summary": "溢价都够用几年了，我不信这几年里大妈不会出特价。",
@@ -134,6 +346,7 @@
     "source_name": "V2EX",
     "source_url": "https://www.v2ex.com/t/1263187",
     "related_source_urls": [
+      "https://www.v2ex.com/t/1263187",
       "https://apps.apple.com/app/apple-store/id6784235932?ct=site&mt=8&pt=119141645",
       "https://play.google.com/store/apps/details?id=com.playfingerdrum.app",
       "https://playfingerdrum.com/blog/zh/2026-11-30-21-day-finger-drumming-plan"
@@ -141,7 +354,7 @@
     "author": "dzqlx1993",
     "published_at": "2026-12-08T14:19:54Z",
     "first_seen_at": "2026-12-08T16:17:11Z",
-    "last_seen_at": "2026-12-08T16:17:11Z",
+    "last_seen_at": "2026-12-08T18:17:05Z",
     "expires_at": null,
     "price": null,
     "original_price": null,
@@ -179,12 +392,13 @@
     "source_name": "V2EX",
     "source_url": "https://www.v2ex.com/t/1263186",
     "related_source_urls": [
+      "https://www.v2ex.com/t/1263186",
       "https://bankstatementconverterai.org/tw/](https://bankstatementconverterai.org/tw/)"
     ],
     "author": "gigode",
     "published_at": "2026-12-08T14:19:52Z",
     "first_seen_at": "2026-12-08T16:17:11Z",
-    "last_seen_at": "2026-12-08T16:17:11Z",
+    "last_seen_at": "2026-12-08T18:17:05Z",
     "expires_at": null,
     "price": null,
     "original_price": null,
@@ -316,7 +530,7 @@
     "author": "cairibin",
     "published_at": "2026-12-08T13:15:53Z",
     "first_seen_at": "2026-12-08T14:17:28Z",
-    "last_seen_at": "2026-12-08T16:17:11Z",
+    "last_seen_at": "2026-12-08T18:17:05Z",
     "expires_at": null,
     "price": null,
     "original_price": null,
@@ -364,7 +578,7 @@
     "author": "Chicring",
     "published_at": "2026-12-08T12:32:00Z",
     "first_seen_at": "2026-12-08T14:17:28Z",
-    "last_seen_at": "2026-12-08T16:17:11Z",
+    "last_seen_at": "2026-12-08T18:17:05Z",
     "expires_at": null,
     "price": 38.0,
     "original_price": null,

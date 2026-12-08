@@ -7,7 +7,7 @@
   {
     "id": "DOMAIN_NETWORK",
     "name": "域名 / DNS / SSL / CDN",
-    "count": 43
+    "count": 45
   },
   {
     "id": "AI_TOOLS",
@@ -17,32 +17,32 @@
   {
     "id": "DEV_TOOLS",
     "name": "开发工具",
-    "count": 144
+    "count": 145
   },
   {
     "id": "DIGITAL_MEMBERSHIP",
     "name": "数字会员 / 流媒体订阅",
-    "count": 55
+    "count": 57
   },
   {
     "id": "HARDWARE",
     "name": "硬件设备",
-    "count": 71
+    "count": 73
   },
   {
     "id": "GAMES",
     "name": "游戏",
-    "count": 28
+    "count": 27
   },
   {
     "id": "STORAGE",
     "name": "存储 / 网盘",
-    "count": 50
+    "count": 49
   },
   {
     "id": "NETWORK",
     "name": "网络 / 流量 / 代理",
-    "count": 72
+    "count": 70
   },
   {
     "id": "SHOPPING",
@@ -57,6 +57,6 @@
   {
     "id": "OTHERS",
     "name": "其他",
-    "count": 99
+    "count": 95
   }
 ]

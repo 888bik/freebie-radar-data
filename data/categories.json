@@ -12,12 +12,12 @@
   {
     "id": "AI_TOOLS",
     "name": "AI 工具 / 大模型",
-    "count": 163
+    "count": 165
   },
   {
     "id": "DEV_TOOLS",
     "name": "开发工具",
-    "count": 148
+    "count": 149
   },
   {
     "id": "DIGITAL_MEMBERSHIP",
@@ -57,6 +57,6 @@
   {
     "id": "OTHERS",
     "name": "其他",
-    "count": 96
+    "count": 98
   }
 ]

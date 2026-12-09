@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-08T22:17:11Z",
-  "total": 385,
+  "generated_at": "2026-12-09T00:17:05Z",
+  "total": 389,
   "by_deal_type": {
-    "LIMITED_FREE": 298,
-    "DISCOUNT": 75,
+    "DISCOUNT": 76,
+    "LIMITED_FREE": 301,
     "FREE": 12
   },
   "by_category": {
-    "OTHERS": 96,
+    "AI_TOOLS": 165,
+    "DEV_TOOLS": 149,
+    "OTHERS": 98,
     "DOMAIN_NETWORK": 47,
     "HARDWARE": 69,
     "STORAGE": 50,
     "NETWORK": 71,
     "EDUCATION": 26,
-    "AI_TOOLS": 163,
-    "DEV_TOOLS": 148,
     "DIGITAL_MEMBERSHIP": 60,
     "SHOPPING": 17,
     "GAMES": 29,

@@ -32,7 +32,7 @@
   {
     "id": "GAMES",
     "name": "游戏",
-    "count": 26
+    "count": 24
   },
   {
     "id": "STORAGE",
@@ -42,12 +42,12 @@
   {
     "id": "NETWORK",
     "name": "网络 / 流量 / 代理",
-    "count": 64
+    "count": 63
   },
   {
     "id": "SHOPPING",
     "name": "购物优惠",
-    "count": 14
+    "count": 13
   },
   {
     "id": "EDUCATION",

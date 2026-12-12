@@ -2,7 +2,7 @@
   {
     "id": "VPS_CLOUD",
     "name": "VPS / 云服务器 / 云服务",
-    "count": 66
+    "count": 65
   },
   {
     "id": "DOMAIN_NETWORK",
@@ -12,12 +12,12 @@
   {
     "id": "AI_TOOLS",
     "name": "AI 工具 / 大模型",
-    "count": 161
+    "count": 159
   },
   {
     "id": "DEV_TOOLS",
     "name": "开发工具",
-    "count": 135
+    "count": 132
   },
   {
     "id": "DIGITAL_MEMBERSHIP",
@@ -42,21 +42,21 @@
   {
     "id": "NETWORK",
     "name": "网络 / 流量 / 代理",
-    "count": 61
+    "count": 60
   },
   {
     "id": "SHOPPING",
     "name": "购物优惠",
-    "count": 13
+    "count": 11
   },
   {
     "id": "EDUCATION",
     "name": "教育 / 课程",
-    "count": 28
+    "count": 27
   },
   {
     "id": "OTHERS",
     "name": "其他",
-    "count": 90
+    "count": 88
   }
 ]

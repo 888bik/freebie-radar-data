@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-12T22:17:04Z",
-  "total": 366,
+  "generated_at": "2026-12-13T00:17:04Z",
+  "total": 365,
   "by_deal_type": {
-    "LIMITED_FREE": 277,
-    "DISCOUNT": 77,
+    "DISCOUNT": 75,
+    "LIMITED_FREE": 278,
     "FREE": 12
   },
   "by_category": {
-    "OTHERS": 92,
-    "VPS_CLOUD": 65,
+    "VPS_CLOUD": 66,
+    "OTHERS": 91,
     "DEV_TOOLS": 130,
     "HARDWARE": 56,
-    "AI_TOOLS": 160,
+    "AI_TOOLS": 159,
     "NETWORK": 60,
     "DOMAIN_NETWORK": 51,
     "STORAGE": 38,

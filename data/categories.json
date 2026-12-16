@@ -12,17 +12,17 @@
   {
     "id": "AI_TOOLS",
     "name": "AI 工具 / 大模型",
-    "count": 165
+    "count": 163
   },
   {
     "id": "DEV_TOOLS",
     "name": "开发工具",
-    "count": 126
+    "count": 125
   },
   {
     "id": "DIGITAL_MEMBERSHIP",
     "name": "数字会员 / 流媒体订阅",
-    "count": 49
+    "count": 48
   },
   {
     "id": "HARDWARE",
@@ -52,11 +52,11 @@
   {
     "id": "EDUCATION",
     "name": "教育 / 课程",
-    "count": 29
+    "count": 28
   },
   {
     "id": "OTHERS",
     "name": "其他",
-    "count": 103
+    "count": 102
   }
 ]

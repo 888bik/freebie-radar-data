@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-19T04:17:04Z",
-  "total": 321,
+  "generated_at": "2026-12-19T06:17:04Z",
+  "total": 322,
   "by_deal_type": {
+    "LIMITED_FREE": 232,
     "DISCOUNT": 77,
-    "LIMITED_FREE": 231,
     "FREE": 13
   },
   "by_category": {
+    "AI_TOOLS": 148,
+    "DEV_TOOLS": 113,
     "OTHERS": 81,
     "SHOPPING": 10,
-    "AI_TOOLS": 147,
-    "DEV_TOOLS": 112,
     "DIGITAL_MEMBERSHIP": 41,
     "STORAGE": 28,
     "DOMAIN_NETWORK": 26,

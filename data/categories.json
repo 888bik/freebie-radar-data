@@ -12,7 +12,7 @@
   {
     "id": "AI_TOOLS",
     "name": "AI 工具 / 大模型",
-    "count": 163
+    "count": 162
   },
   {
     "id": "DEV_TOOLS",
@@ -52,11 +52,11 @@
   {
     "id": "EDUCATION",
     "name": "教育 / 课程",
-    "count": 17
+    "count": 16
   },
   {
     "id": "OTHERS",
     "name": "其他",
-    "count": 71
+    "count": 73
   }
 ]

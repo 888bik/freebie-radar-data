@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-24T18:17:04Z",
-  "total": 383,
+  "generated_at": "2026-12-24T20:17:04Z",
+  "total": 385,
   "by_deal_type": {
-    "LIMITED_FREE": 275,
-    "DISCOUNT": 98,
+    "DISCOUNT": 99,
+    "LIMITED_FREE": 276,
     "FREE": 10
   },
   "by_category": {
-    "HARDWARE": 47,
-    "NETWORK": 73,
-    "OTHERS": 84,
+    "HARDWARE": 48,
+    "NETWORK": 74,
+    "OTHERS": 85,
     "AI_TOOLS": 184,
     "DEV_TOOLS": 141,
     "DIGITAL_MEMBERSHIP": 76,

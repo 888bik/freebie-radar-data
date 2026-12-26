@@ -2,7 +2,7 @@
   {
     "id": "VPS_CLOUD",
     "name": "VPS / 云服务器 / 云服务",
-    "count": 86
+    "count": 87
   },
   {
     "id": "DOMAIN_NETWORK",
@@ -17,7 +17,7 @@
   {
     "id": "DEV_TOOLS",
     "name": "开发工具",
-    "count": 163
+    "count": 165
   },
   {
     "id": "DIGITAL_MEMBERSHIP",
@@ -57,6 +57,6 @@
   {
     "id": "OTHERS",
     "name": "其他",
-    "count": 97
+    "count": 96
   }
 ]

@@ -22,12 +22,12 @@
   {
     "id": "DIGITAL_MEMBERSHIP",
     "name": "数字会员 / 流媒体订阅",
-    "count": 75
+    "count": 74
   },
   {
     "id": "HARDWARE",
     "name": "硬件设备",
-    "count": 57
+    "count": 58
   },
   {
     "id": "GAMES",
@@ -57,6 +57,6 @@
   {
     "id": "OTHERS",
     "name": "其他",
-    "count": 92
+    "count": 91
   }
 ]

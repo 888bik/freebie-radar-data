@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-28T20:17:05Z",
+  "generated_at": "2026-12-28T22:17:04Z",
   "total": 425,
   "by_deal_type": {
-    "DISCOUNT": 92,
-    "LIMITED_FREE": 325,
+    "DISCOUNT": 93,
+    "LIMITED_FREE": 324,
     "FREE": 8
   },
   "by_category": {
-    "HARDWARE": 66,
     "OTHERS": 107,
+    "HARDWARE": 66,
     "DEV_TOOLS": 157,
     "AI_TOOLS": 184,
     "GAMES": 21,

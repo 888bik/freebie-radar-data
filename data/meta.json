@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-31T22:17:05Z",
-  "total": 396,
+  "generated_at": "2027-01-01T00:17:04Z",
+  "total": 395,
   "by_deal_type": {
     "LIMITED_FREE": 306,
-    "DISCOUNT": 81,
+    "DISCOUNT": 80,
     "FREE": 9
   },
   "by_category": {
     "OTHERS": 92,
     "SHOPPING": 13,
-    "AI_TOOLS": 162,
+    "AI_TOOLS": 161,
     "DEV_TOOLS": 146,
     "HARDWARE": 63,
     "STORAGE": 37,
